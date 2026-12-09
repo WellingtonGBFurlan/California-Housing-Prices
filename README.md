@@ -16,6 +16,9 @@ A estrutura inicial de organização do projeto foi baseada no
 desenvolvido por Francisco Bustamante e disponibilizado como referência. 
 Essa estrutura foi adaptada e ampliada para atender às necessidades deste projeto.
 
+Acesse a aplicação interativa desenvolvida com Streamlit:
+[California Housing Prices – Acessar aplicação](https://projeto-california-housing-prices.streamlit.app/)
+
 ## Organização do projeto
 
 ```
